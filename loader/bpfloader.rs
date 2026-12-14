@@ -282,6 +282,7 @@ const CPUSTATS_FILE: BpfFileDesc = BpfFileDesc {
         ProgDesc { auto_attach: true, ..ProgDesc::new(GID_SYSTEM, "bpf_prog_sched_process_free") },
         ProgDesc::new(GID_SYSTEM, "bpf_prog_test_inject"),
     ],
+    ..BPF_FILE_DESC_DEFAULT
 };
 
 const FILE_ARR: &[BpfFileDesc] = &[
